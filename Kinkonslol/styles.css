@@ -1,0 +1,104 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+.head {
+    width: 100%;
+    height: 150px;
+    background-image: url(kal.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.head-title {
+    color: white;
+    font-style: italic;
+    text-align: center;
+    font-size: 80px;
+    font-weight: 900;
+}
+.main {
+    width: 100%;
+    height: 70px;
+    background-color: rgb(82, 67, 60);
+}
+.main-menu {
+    gap: 5%;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+
+    align-items: center;
+    height: 100%;
+}
+button {
+   width: 200px;
+   border-radius: 50px;
+   border: 3px solid white;
+   height: 50px;
+   font-weight: bold;
+   text-decoration: underline;
+}
+button:hover {
+    background-color: rgb(82, 67, 60);
+    color: white;
+}
+table {
+  margin: 0 auto;
+  width: 70%;
+  border: 1px dashed black;
+}
+th {
+    text-align: center;
+}
+td {
+     text-align: center;
+}
+.adres-list {
+    list-style-type: "o ";
+    padding-left: 100px;
+    margin-top: 20px;
+
+}
+.footer {
+    width: 100%;
+    height: 100px;
+    background-color: rgb(82, 67, 60);
+    margin-top: 20px;
+}
+.footer-p {
+    color: white;
+    text-align: center;
+    padding-top: 40px;
+    font-weight: bold;
+    font-size: large;
+}
+:root {
+    --container-bg-color: #f5f5f5;
+    --bg-color: #ffffff;
+    --text-color: #223223;
+    --accent-color: #b37f5c;
+}
+
+.dark-mode {
+    --container-bg-color: #33353;
+    --bg-color: #333333;
+    --text-color: #f0f0f0;
+    --accent-color: #8ab4f0;
+}
+
+#btn-head {
+    width: 80px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: white;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+body{
+
+    background-color: var(--bg-color, #ffffff);
+    color: var(--text-color, #222222);
+}
